@@ -9,7 +9,8 @@
   publish = "dist"
 
 [build.environment]
-  NODE_VERSION = "20"
+  # Sanity Studio 7 needs Node 22.21 or later; 24 is the current LTS.
+  NODE_VERSION = "24"
   # The Studio build peaks near 3 GB; Node's default heap limit is about 2 GB.
   NODE_OPTIONS = "--max-old-space-size=4096"
 
